@@ -1,4 +1,4 @@
-bimport EventEmitter from "node:events"  
+import EventEmitter from "node:events"  
 
 function createDomElements(){
     const emitter = new EventEmitter();
