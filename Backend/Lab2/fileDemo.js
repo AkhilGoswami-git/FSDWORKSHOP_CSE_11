@@ -1,4 +1,4 @@
-import fs from "node:fs/promises"
+bimport fs from "node:fs/promises"
 const filePath = "userData.txt"
 
 
