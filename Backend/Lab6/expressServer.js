@@ -1,5 +1,5 @@
 import express from 'express'
-import dotenv from 'dotenv'
+bimport dotenv from 'dotenv'
 import cors from 'cors'
 
 const port = 3000
