@@ -4,7 +4,7 @@ const array = [
     {
         id: 1,
         name: "Akarsh",
-        age: 0
+        age: 20
     },
     {
         id: 2,
