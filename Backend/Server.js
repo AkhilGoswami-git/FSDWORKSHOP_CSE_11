@@ -10,7 +10,7 @@ const FILE_PATH = path.join(__dirname, 'users.json');
 // Middleware
 app.use(express.json());
 app.use(cors());
- 
+
 // Helper function: Read users from JSON file
 const readUsers = () => {
     if (!fs.existsSync(FILE_PATH)) {
