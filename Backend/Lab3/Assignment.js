@@ -2,7 +2,7 @@ import http from "http";
 import os from "os";
 import fs from "node:fs/promises";
 const filePath = "userData.json";
-async function createFile(data) {
+a sync function createFile(data) {
   try {
     await fs.writeFile(filePath, JSON.stringify(data, null, 2), "utf8");
     console.log("File created successfully");
