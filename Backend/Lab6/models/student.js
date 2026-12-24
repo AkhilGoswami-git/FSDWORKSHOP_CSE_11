@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 const studentSchema = new mongoose.Schema({
-    name : Strin g ,
+    name : String ,
     email : String ,
     course : String,
 });
